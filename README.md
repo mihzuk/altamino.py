@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **Este fork ya no se mantiene.** Sigue como librería propia en **[zarpabot](https://github.com/mihzuk/zarpabot)**, con el mismo historial, los arreglos y las funciones nuevas, pruebas y versiones. Para pasarte, cambia los imports de `altamino` a `zarpabot`.
+>
+> **This fork is no longer maintained.** It continues as **[zarpabot](https://github.com/mihzuk/zarpabot)**.
+
 <div align="center">
 
 ![](https://raw.githubusercontent.com/altamino/altamino.py/refs/heads/main/docs/res/banner.png)
